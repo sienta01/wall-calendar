@@ -109,16 +109,34 @@ sudo systemctl set-default multi-user.target
 
 Set the time zone with `sudo raspi-config`; the calendar uses it.
 
-## 2. Build and copy
+## 2. Install
 
-On a computer with [Go](https://go.dev). For a 64-bit system (`uname -m` on the
-Pi says `aarch64`):
+### Download
+
+Ready-made files are on the
+[releases page](https://github.com/sienta01/wall-calendar/releases/latest). For a
+64-bit system (`uname -m` on the Pi says `aarch64`), run this on the Pi:
+
+```bash
+curl -LO https://github.com/sienta01/wall-calendar/releases/download/v1.0.0/wallcal-1.0.0-linux-arm64.tar.gz
+```
+
+```bash
+tar -xzf wallcal-1.0.0-linux-arm64.tar.gz && cd wallcal-1.0.0-linux-arm64
+```
+
+For a 32-bit system (`armv6l` or `armv7l`), use `armv6` instead of `arm64` in both
+commands. Then continue with "Set up on the Pi".
+
+### Or build it yourself
+
+On a computer with [Go](https://go.dev). For a 64-bit system:
 
 ```bash
 CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -ldflags="-s -w" -o wallcal .
 ```
 
-For a 32-bit system (`armv6l` or `armv7l`):
+For a 32-bit system:
 
 ```bash
 CGO_ENABLED=0 GOOS=linux GOARCH=arm GOARM=6 go build -trimpath -ldflags="-s -w" -o wallcal .
@@ -130,7 +148,9 @@ Replace `pi@raspberrypi.local` with your user and Pi:
 scp wallcal wallcal@.service config.example.json pi@raspberrypi.local:
 ```
 
-Then on the Pi:
+### Set up on the Pi
+
+In the folder with the files:
 
 ```bash
 sudo install wallcal /usr/local/bin/

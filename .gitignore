@@ -2,6 +2,7 @@
 /wallcal
 /*@*.local
 /_artifacts/
+/dist/
 
 # Google client, sign-ins and settings with an API key
 client*.json
