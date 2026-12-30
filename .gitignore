@@ -1,0 +1,13 @@
+# Builds, also a copy left by scp without the colon after the host
+/wallcal
+/*@*.local
+/_artifacts/
+
+# Google client, sign-ins and settings with an API key
+client*.json
+credentials*.json
+/config.json
+/accounts/
+/data/
+
+.DS_Store

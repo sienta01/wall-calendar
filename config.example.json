@@ -1,0 +1,14 @@
+{
+  "latitude": -6.2,
+  "longitude": 106.82,
+  "language": "id",
+  "return_to_today_minutes": 5,
+  "weather_view": "hourly",
+  "weather_provider": "open-meteo",
+  "pirate_weather_key": "",
+  "columns": [
+    {"width": 4, "parts": [{"type": "clock"}, {"type": "weather"}]},
+    {"width": 6, "parts": [{"type": "day"}]},
+    {"width": 9, "parts": [{"type": "month"}]}
+  ]
+}
