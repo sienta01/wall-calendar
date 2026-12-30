@@ -15,7 +15,7 @@ Calendars come from any number of Google accounts, weather from
 [Open-Meteo](https://open-meteo.com), which needs no account, or from
 [Pirate Weather](https://pirateweather.net) with your own API key.
 
-Today looks like the day view of G-Kalender: all-day events on top, then all 24
+Today looks like the day view of [G-Kalender](https://github.com/sienta01/g-kalender): all-day events on top, then all 24
 hours with the events as blocks. Events at the same time stand side by side,
 finished ones are dimmed, and a red line marks the current time.
 
