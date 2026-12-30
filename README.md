@@ -255,9 +255,6 @@ Google warns that it has not verified the app, because it is your own. Continue
 through **Advanced**, and tick all permissions: one is for reading calendars, the
 other for changing events. A company or school may block such apps for its accounts.
 
-Accounts added with an earlier version could only read. Run `wallcal auth` with the
-same name again to be able to change events.
-
 At first the screen shows the calendars that are ticked in the calendar list at
 <https://calendar.google.com>, in the same colors. You can change that on the screen,
 see "Show and hide calendars". Their names and colors are listed
